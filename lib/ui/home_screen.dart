@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
-import 'package:news_app/api_manager.dart';
-import 'package:news_app/news_ui.dart';
+import 'package:news_app/ui/news_ui.dart';
+import 'package:news_app/utils/api_manager.dart';
 
 class HomeScreen extends StatelessWidget {
   const HomeScreen({super.key});
@@ -29,7 +29,7 @@ class HomeScreen extends StatelessWidget {
           title: Text(
             'News',
             style: TextStyle(
-                color: Colors.white, fontSize: 30, fontWeight: FontWeight.w300),
+                color: Colors.white, fontSize: 22, fontWeight: FontWeight.w300),
           ),
           centerTitle: true,
           actions: [
